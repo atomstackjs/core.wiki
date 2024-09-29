@@ -1,4 +1,4 @@
-# Tenancy Overview
+## Tenancy
 
 In service-oriented architectures, **tenancy** refers to the isolation of services within specific **namespaces**, called **tenants**. This allows services to be separated by unique identifiers, typically a **CUID** (Collision-Resistant Unique Identifier). Tenancy enables services to operate independently, providing scalability and isolation for different environments or customers.
 
